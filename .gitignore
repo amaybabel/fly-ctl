@@ -1,3 +1,6 @@
 personal-notes/
 venv/
-experiments/ 
+experiments/
+.venv/
+__pycache__/
+data/
