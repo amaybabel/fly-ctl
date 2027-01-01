@@ -18,3 +18,5 @@ My goal is to build a brain-computer interface (BCI) for a virtually embodied Dr
 The fly's connectome and virtual body form a closed-loop environment in which neural activity drives movement, and movement generates sensory feedback. To mirror the constraints of human BCIs, where no complete connectome is available, the model itself has no direct access to the underlying neural circuitry. Instead, it must learn solely from the responses it observes through simulated electrodes under different stimulation patterns.
 
 In layman's terms, I'm building algorithms for BCIs that can deliver partial-dive VR for the virtual fruit fly brain. The goal is to stimulate its brain so it feels like its body is moving, even when it’s standing perfectly still. 
+
+# More to come soon!
