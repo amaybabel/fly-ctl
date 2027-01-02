@@ -4,3 +4,13 @@ experiments/
 .venv/
 __pycache__/
 data/
+
+# Python caches and build output
+*.py[cod]
+build/
+dist/
+*.egg-info/
+.ipynb_checkpoints/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
